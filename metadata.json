@@ -1,0 +1,5 @@
+{
+  "name": "Personal Countdown & Daily Reminder",
+  "description": "A local-first, bilingual (Arabic/English) Personal Countdown & Daily Reminder PWA with IndexedDB persistence and browser notifications.",
+  "requestFramePermissions": []
+}
